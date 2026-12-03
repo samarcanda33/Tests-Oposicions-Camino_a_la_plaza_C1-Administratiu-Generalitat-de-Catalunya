@@ -1,0 +1,386 @@
+{
+ "version": "202612032300",
+ "total": 350,
+ "totals": {
+  "teoric": 305,
+  "practic": 45
+ },
+ "shards": [
+  {
+   "type": "teoric",
+   "topic": "t01",
+   "level": "GENERAL",
+   "file": "questions/teoric/t01.json",
+   "count": 13,
+   "hash": "ffb6200236"
+  },
+  {
+   "type": "teoric",
+   "topic": "t02",
+   "level": "GENERAL",
+   "file": "questions/teoric/t02.json",
+   "count": 13,
+   "hash": "b4b5c03622"
+  },
+  {
+   "type": "teoric",
+   "topic": "t03",
+   "level": "GENERAL",
+   "file": "questions/teoric/t03.json",
+   "count": 13,
+   "hash": "d7270bbd53"
+  },
+  {
+   "type": "teoric",
+   "topic": "t04",
+   "level": "GENERAL",
+   "file": "questions/teoric/t04.json",
+   "count": 8,
+   "hash": "d7dca4d412"
+  },
+  {
+   "type": "teoric",
+   "topic": "t05",
+   "level": "GENERAL",
+   "file": "questions/teoric/t05.json",
+   "count": 10,
+   "hash": "99310fae99"
+  },
+  {
+   "type": "teoric",
+   "topic": "t06",
+   "level": "GENERAL",
+   "file": "questions/teoric/t06.json",
+   "count": 15,
+   "hash": "0d1858e4d1"
+  },
+  {
+   "type": "teoric",
+   "topic": "t07",
+   "level": "GENERAL",
+   "file": "questions/teoric/t07.json",
+   "count": 7,
+   "hash": "7cfe175eaa"
+  },
+  {
+   "type": "teoric",
+   "topic": "t08",
+   "level": "GENERAL",
+   "file": "questions/teoric/t08.json",
+   "count": 14,
+   "hash": "a72d45c0b8"
+  },
+  {
+   "type": "teoric",
+   "topic": "t09",
+   "level": "GENERAL",
+   "file": "questions/teoric/t09.json",
+   "count": 16,
+   "hash": "c80e8e2797"
+  },
+  {
+   "type": "teoric",
+   "topic": "t10",
+   "level": "GENERAL",
+   "file": "questions/teoric/t10.json",
+   "count": 14,
+   "hash": "19c9b121dd"
+  },
+  {
+   "type": "teoric",
+   "topic": "t11",
+   "level": "GENERAL",
+   "file": "questions/teoric/t11.json",
+   "count": 16,
+   "hash": "48a555e718"
+  },
+  {
+   "type": "teoric",
+   "topic": "t12",
+   "level": "GENERAL",
+   "file": "questions/teoric/t12.json",
+   "count": 14,
+   "hash": "8b4a82509d"
+  },
+  {
+   "type": "teoric",
+   "topic": "t13",
+   "level": "GENERAL",
+   "file": "questions/teoric/t13.json",
+   "count": 11,
+   "hash": "90adeeee86"
+  },
+  {
+   "type": "teoric",
+   "topic": "t14",
+   "level": "GENERAL",
+   "file": "questions/teoric/t14.json",
+   "count": 9,
+   "hash": "8a619d1e45"
+  },
+  {
+   "type": "teoric",
+   "topic": "t15",
+   "level": "GENERAL",
+   "file": "questions/teoric/t15.json",
+   "count": 13,
+   "hash": "b618232a2c"
+  },
+  {
+   "type": "teoric",
+   "topic": "t16",
+   "level": "GENERAL",
+   "file": "questions/teoric/t16.json",
+   "count": 13,
+   "hash": "135fe758cb"
+  },
+  {
+   "type": "teoric",
+   "topic": "t17",
+   "level": "GENERAL",
+   "file": "questions/teoric/t17.json",
+   "count": 14,
+   "hash": "a2f549b2af"
+  },
+  {
+   "type": "teoric",
+   "topic": "t18",
+   "level": "GENERAL",
+   "file": "questions/teoric/t18.json",
+   "count": 26,
+   "hash": "fb25875cd9"
+  },
+  {
+   "type": "teoric",
+   "topic": "t19",
+   "level": "GENERAL",
+   "file": "questions/teoric/t19.json",
+   "count": 16,
+   "hash": "85097b495d"
+  },
+  {
+   "type": "teoric",
+   "topic": "t20",
+   "level": "GENERAL",
+   "file": "questions/teoric/t20.json",
+   "count": 10,
+   "hash": "aa4d0ccd55"
+  },
+  {
+   "type": "teoric",
+   "topic": "t21",
+   "level": "GENERAL",
+   "file": "questions/teoric/t21.json",
+   "count": 10,
+   "hash": "821bee523d"
+  },
+  {
+   "type": "teoric",
+   "topic": "t22",
+   "level": "GENERAL",
+   "file": "questions/teoric/t22.json",
+   "count": 8,
+   "hash": "3658105b02"
+  },
+  {
+   "type": "teoric",
+   "topic": "t23",
+   "level": "GENERAL",
+   "file": "questions/teoric/t23.json",
+   "count": 8,
+   "hash": "aad36241d0"
+  },
+  {
+   "type": "teoric",
+   "topic": "t24",
+   "level": "GENERAL",
+   "file": "questions/teoric/t24.json",
+   "count": 7,
+   "hash": "9f57376338"
+  },
+  {
+   "type": "teoric",
+   "topic": "t25",
+   "level": "GENERAL",
+   "file": "questions/teoric/t25.json",
+   "count": 7,
+   "hash": "e342f96594"
+  },
+  {
+   "type": "practic",
+   "topic": "t02",
+   "level": "GENERAL",
+   "file": "questions/practic/t02.json",
+   "count": 1,
+   "hash": "d6d3424fc1"
+  },
+  {
+   "type": "practic",
+   "topic": "t03",
+   "level": "GENERAL",
+   "file": "questions/practic/t03.json",
+   "count": 2,
+   "hash": "30d9da8c7b"
+  },
+  {
+   "type": "practic",
+   "topic": "t04",
+   "level": "GENERAL",
+   "file": "questions/practic/t04.json",
+   "count": 1,
+   "hash": "fe776e2f99"
+  },
+  {
+   "type": "practic",
+   "topic": "t05",
+   "level": "GENERAL",
+   "file": "questions/practic/t05.json",
+   "count": 2,
+   "hash": "7d3a8c843c"
+  },
+  {
+   "type": "practic",
+   "topic": "t06",
+   "level": "GENERAL",
+   "file": "questions/practic/t06.json",
+   "count": 1,
+   "hash": "3950707856"
+  },
+  {
+   "type": "practic",
+   "topic": "t08",
+   "level": "GENERAL",
+   "file": "questions/practic/t08.json",
+   "count": 3,
+   "hash": "be490e14c3"
+  },
+  {
+   "type": "practic",
+   "topic": "t09",
+   "level": "GENERAL",
+   "file": "questions/practic/t09.json",
+   "count": 4,
+   "hash": "d4ea0b95b1"
+  },
+  {
+   "type": "practic",
+   "topic": "t10",
+   "level": "GENERAL",
+   "file": "questions/practic/t10.json",
+   "count": 2,
+   "hash": "85b9088742"
+  },
+  {
+   "type": "practic",
+   "topic": "t11",
+   "level": "GENERAL",
+   "file": "questions/practic/t11.json",
+   "count": 2,
+   "hash": "71250026d0"
+  },
+  {
+   "type": "practic",
+   "topic": "t12",
+   "level": "GENERAL",
+   "file": "questions/practic/t12.json",
+   "count": 2,
+   "hash": "8ddfa07d83"
+  },
+  {
+   "type": "practic",
+   "topic": "t13",
+   "level": "GENERAL",
+   "file": "questions/practic/t13.json",
+   "count": 2,
+   "hash": "cbd2204909"
+  },
+  {
+   "type": "practic",
+   "topic": "t14",
+   "level": "GENERAL",
+   "file": "questions/practic/t14.json",
+   "count": 3,
+   "hash": "115ba02251"
+  },
+  {
+   "type": "practic",
+   "topic": "t15",
+   "level": "GENERAL",
+   "file": "questions/practic/t15.json",
+   "count": 1,
+   "hash": "453deb1351"
+  },
+  {
+   "type": "practic",
+   "topic": "t16",
+   "level": "GENERAL",
+   "file": "questions/practic/t16.json",
+   "count": 3,
+   "hash": "4fc1ea646e"
+  },
+  {
+   "type": "practic",
+   "topic": "t17",
+   "level": "GENERAL",
+   "file": "questions/practic/t17.json",
+   "count": 3,
+   "hash": "eacad2baed"
+  },
+  {
+   "type": "practic",
+   "topic": "t18",
+   "level": "GENERAL",
+   "file": "questions/practic/t18.json",
+   "count": 4,
+   "hash": "479347314c"
+  },
+  {
+   "type": "practic",
+   "topic": "t19",
+   "level": "GENERAL",
+   "file": "questions/practic/t19.json",
+   "count": 2,
+   "hash": "1dd92c9ca3"
+  },
+  {
+   "type": "practic",
+   "topic": "t20",
+   "level": "GENERAL",
+   "file": "questions/practic/t20.json",
+   "count": 1,
+   "hash": "7d54ce8e62"
+  },
+  {
+   "type": "practic",
+   "topic": "t21",
+   "level": "GENERAL",
+   "file": "questions/practic/t21.json",
+   "count": 2,
+   "hash": "585b87f834"
+  },
+  {
+   "type": "practic",
+   "topic": "t23",
+   "level": "GENERAL",
+   "file": "questions/practic/t23.json",
+   "count": 1,
+   "hash": "1667b1c8b5"
+  },
+  {
+   "type": "practic",
+   "topic": "t24",
+   "level": "GENERAL",
+   "file": "questions/practic/t24.json",
+   "count": 2,
+   "hash": "661155ba0b"
+  },
+  {
+   "type": "practic",
+   "topic": "t25",
+   "level": "GENERAL",
+   "file": "questions/practic/t25.json",
+   "count": 1,
+   "hash": "5bc0aef6bc"
+  }
+ ]
+}
