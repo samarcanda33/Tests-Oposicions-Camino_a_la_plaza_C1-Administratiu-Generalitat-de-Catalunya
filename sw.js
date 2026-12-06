@@ -1,6 +1,6 @@
 // Service worker: funcionament offline i càrrega ràpida.
 // Quan publiquis canvis de codi, puja el número de VERSION perquè els mòbils s'actualitzin.
-const VERSION = "v1";
+const VERSION = "v2";
 const SHELL = `c1-shell-${VERSION}`, DATA = "c1-data";
 const FILES = ["./", "index.html", "css/app.css", "js/app.js", "js/store.js", "js/bank.js", "js/messages.js",
   "manifest.webmanifest", "icons/logo.png", "icons/icon-192.png", "icons/icon-512.png", "icons/favicon-32.png", "data/topics.json"];
